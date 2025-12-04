@@ -28,6 +28,8 @@ h2, h3{
   font-style: italic;
   font-size: 0.7em;
   color: #FF0000;
+  background-color: #ffffff;
+  border: #FF0000 1px solid;
 }
 
 .kerdeskep{
@@ -37,4 +39,8 @@ h2, h3{
 
 a{
   color:red;
+}
+
+img{
+  width: 400px;
 }
